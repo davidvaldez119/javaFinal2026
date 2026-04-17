@@ -12,6 +12,14 @@ public class Circulo {
     this.color = color;
   }
 
+  public Double getRadio() {
+    return radio;
+  }
+
+  public void setRadio(Double radio) {
+    this.radio = radio;
+  }
+
   double CalcularArea() {
     return Math.PI * this.radio;
   }

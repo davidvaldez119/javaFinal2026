@@ -16,6 +16,10 @@ public class Cilindro extends Circulo {
     return super.CalcularArea() * this.altura;
   }
 
+  public double CalcularAreaLateral() {
+    return 2 * Math.PI * this.altura + 2 * super.CalcularArea();
+  }
+
   @Override
   public String toString() {
     // TODO Auto-generated method stub

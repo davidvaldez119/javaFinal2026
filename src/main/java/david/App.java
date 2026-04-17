@@ -1,5 +1,7 @@
 package david;
 
+import java.awt.Color;
+
 /**
  * Hello world!
  */
@@ -20,5 +22,10 @@ public class App {
     Factura f1 = new Factura(c1);
     System.out.println(f1.toString());
     System.out.println(f1.Descuento(25000.00));
+    Circulo c7 = new Circulo(1.5, Color.BLUE);
+    System.out.println(c7.toString());
+    Cilindro cl3 = new Cilindro(2.4, Color.CYAN, 4.5);
+    System.out.println(cl3.toString());
+    System.out.println(cl3.CalcularAreaLateral());
   }
 }
