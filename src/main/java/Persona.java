@@ -1,4 +1,4 @@
-package guia4;
+//package guia4;
 
 public class Persona {
 
@@ -99,4 +99,15 @@ public class Persona {
     }
   }
 
+  @java.lang.Override
+  public java.lang.String toString() {
+    return "Persona{" +
+            "nombre='" + nombre + '\'' +
+            ", edad=" + edad +
+            ", dni=" + dni +
+            ", genero=" + genero +
+            ", peso=" + peso +
+            ", altura=" + altura +
+            '}';
+  }
 }
